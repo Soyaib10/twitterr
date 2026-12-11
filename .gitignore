@@ -1,0 +1,29 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary and coverage output
+*.test
+*.out
+coverage.txt
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directory (if you use vendoring)
+vendor/
+
+# Environment files with secrets
+.env
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Personal learning notes (not for GitHub yet)
+notes/
